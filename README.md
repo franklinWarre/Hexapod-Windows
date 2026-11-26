@@ -41,13 +41,10 @@ Build and samples from my engineering notebook:
 <img width="635" height="670" alt="image" src="https://github.com/user-attachments/assets/a1ff342d-03ef-4997-9e3d-7e4f1d81ffa9" />
 <img width="620" height="787" alt="image" src="https://github.com/user-attachments/assets/72631028-9518-440f-96d9-83da0f77e5c5" />
 <img width="583" height="729" alt="image" src="https://github.com/user-attachments/assets/e34c4752-0645-4e41-b633-1219c8198fe8" />
-<img width="550" height="722" alt="image" src="https://github.com/user-attachments/assets/d6bf6107-2666-4615-898f-47b7f0200dc6" />
-<img width="528" height="652" alt="image" src="https://github.com/user-attachments/assets/c00294bf-c91a-4248-a500-df394b4a1f45" />
 <br>
 I am currently taking a linear algebra course, so I will revisit these transformation after midterms. 
 <br>
 <img width="570" height="774" alt="image" src="https://github.com/user-attachments/assets/b7fd8fb0-a92d-4a8e-a387-27a2d6b3445a" />
-<img width="575" height="735" alt="image" src="https://github.com/user-attachments/assets/654039ca-7fdb-4eaa-aeb9-3e2d185962c5" />
 <br>
 Note that with some testing and condensing, I did manage to fit the hexapod onto a slimmer profile, small enough for each frame part to be one piece, printed on a standard build size (25x25cm, ish). 
 <br>
@@ -70,7 +67,6 @@ Some changes to the electronics layout have been made, although the core compone
 <br>
 **What is still to be done:**
 <br>
-	The other side PCA has to be swapped (scheduled for prior to October 1st)
 	Raspberry Pi <-> ESP link must be validated. 
 	Major programming and sensor integration.
 	Making the robot walk to a demo-worthy standard
@@ -79,7 +75,7 @@ Some changes to the electronics layout have been made, although the core compone
 <br>
 **Stretch Goals:**
 <br>
-	LiDAR, either simple point cloud or full SLAM
+	Computer vision using Raspberry Pi AI Camera
 	Autonomous walking/navigation.
 	
 	
